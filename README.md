@@ -21,7 +21,7 @@ Useful when you hit the free-tier context limit and need to carry your conversat
 
 > Chrome Web Store submission is pending. Install manually for now.
 
-1. Download or clone this repository
+1. Download the zip or clone this repository
 2. Open Chrome and go to `chrome://extensions`
 3. Enable **Developer mode** (toggle in the top-right)
 4. Click **Load unpacked**
